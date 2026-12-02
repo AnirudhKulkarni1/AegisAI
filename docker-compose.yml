@@ -1,0 +1,13 @@
+services:
+  aegisai:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      DATABASE_URL: sqlite:////data/aegisai.db
+    volumes:
+      - aegisai_data:/data
+    restart: unless-stopped
+
+volumes:
+  aegisai_data:

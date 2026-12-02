@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.db
+models/*.joblib
+data/csic_2010/*
+!data/csic_2010/.gitkeep
+reports/*
+!reports/.gitkeep
